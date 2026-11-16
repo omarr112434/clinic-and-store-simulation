@@ -1,0 +1,35 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run simulator",
+      "request": "launch",
+      "mainClass": "sim.gui.MainWindow"
+    },
+    {
+      "type": "java",
+      "name": "Run core self-test",
+      "request": "launch",
+      "mainClass": "sim.test.CoreSelfTest"
+    },
+    {
+      "type": "java",
+      "name": "Run store self-test",
+      "request": "launch",
+      "mainClass": "sim.test.StoreSelfTest"
+    },
+    {
+      "type": "java",
+      "name": "Run clinic self-test",
+      "request": "launch",
+      "mainClass": "sim.test.ClinicSelfTest"
+    },
+    {
+      "type": "java",
+      "name": "Run experiment self-test",
+      "request": "launch",
+      "mainClass": "sim.test.ExperimentSelfTest"
+    }
+  ]
+}

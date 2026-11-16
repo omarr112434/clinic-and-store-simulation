@@ -1,0 +1,6 @@
+# Windows scripts need CRLF line endings; shell scripts need LF.
+*.bat text eol=crlf
+*.sh text eol=lf
+*.java text eol=lf
+*.md text eol=lf
+*.jar binary

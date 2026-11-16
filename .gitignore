@@ -1,0 +1,9 @@
+# Build output
+out/
+# A JDK unzipped into the project folder, and its download (see README.md, "Java on drive D:")
+*jdk*/
+*JDK*/
+OpenJDK*.zip
+jdk-*.zip
+# Java's temporary files while the scripts run
+.tmp/
