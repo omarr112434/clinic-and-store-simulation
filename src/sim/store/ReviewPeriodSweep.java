@@ -242,7 +242,7 @@ public final class ReviewPeriodSweep {
     }
 
     /**
-     * Works out the cost per order at which one N stops paying off against
+     * Calculates the cost per order at which one N stops paying off against
      * the base N. Reviewing more often loses fewer sales but places more
      * orders; the spec gives no cost per order, so this says how cheap
      * ordering must be for the extra profit to survive:

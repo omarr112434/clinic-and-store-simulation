@@ -1,5 +1,11 @@
 {
   "java.project.sourcePaths": ["src"],
   "java.project.outputPath": "out",
-  "files.encoding": "utf8"
+  "files.encoding": "utf8",
+  "files.exclude": {
+    "**/.tmp": true,
+    "**/out": true,
+    "**/jdk-21-windows-x64.zip": true,
+    "**/jdk-21.0.13.1-zulu": true
+  }
 }

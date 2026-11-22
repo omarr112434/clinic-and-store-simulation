@@ -2,20 +2,20 @@ package sim.core;
 
 /**
  * The combined linear congruential generator of L'Ecuyer (1988), as given in
- * Banks et al., <i>Discrete-Event System Simulation</i>, chapter 7
+ * Banks et al., Discrete-Event System Simulation, chapter 7
  * ("Combined Linear Congruential Generators").
  *
- * <pre>
+ * 
  *   X1(j+1) = 40014 * X1(j)  mod 2147483563
  *   X2(j+1) = 40692 * X2(j)  mod 2147483399
  *   X(j+1)  = (X1(j+1) - X2(j+1)) mod 2147483562
- *   R(j+1)  = X(j+1) / 2147483563          if X(j+1) &gt; 0
+ *   R(j+1)  = X(j+1) / 2147483563          if X(j+1) > 0
  *           = 2147483562 / 2147483563      if X(j+1) = 0
- * </pre>
+ * 
  *
- * <p>Its period is about 2 x 10^18, far more numbers than any run here
+ * Its period is about 2 x 10^18, far more numbers than any run here
  * needs. The same seeds always give the same numbers, so every run can be
- * repeated exactly.</p>
+ * repeated exactly.
  */
 public final class CombinedLcg implements RandomSource {
 

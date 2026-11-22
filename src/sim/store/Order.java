@@ -98,7 +98,7 @@ public final class Order {
     }
 
     /**
-     * Tells whether the space check cut this order below what was wanted.
+     * Checks if the space check cut this order below what was wanted.
      *
      * @return true if less was ordered than the rule asked for
      */

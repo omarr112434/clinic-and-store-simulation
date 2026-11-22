@@ -29,7 +29,7 @@ public enum DeliveryTiming {
     }
 
     /**
-     * Works out the day an order arrives.
+     * Calculates the day an order arrives.
      *
      * @param orderDay the day the order was placed (at close of business)
      * @param leadTime the lead time L in days

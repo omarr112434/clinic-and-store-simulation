@@ -5,8 +5,8 @@ package sim.core;
  * mean, sample standard deviation, and a 95% confidence interval
  * mean +/- t(0.025, R-1) * S / sqrt(R).
  *
- * <p>The mean and variance are updated one value at a time (Welford's
- * method), so no list of values has to be kept.</p>
+ * The mean and variance are updated one value at a time (Welford's
+ * method), so no list of values has to be kept.
  */
 public final class SummaryStatistics {
 
@@ -185,9 +185,9 @@ public final class SummaryStatistics {
     }
 
     /**
-     * Works out how many replications are needed for a 95% confidence
+     * Calculates how many replications are needed for a 95% confidence
      * interval no wider than +/- targetHalfWidth: the smallest R (at least
-     * minimum) with R &gt;= (t(0.025, R-1) * S0 / epsilon)^2, where S0 is the
+     * minimum) with R >= (t(0.025, R-1) * S0 / epsilon)^2, where S0 is the
      * standard deviation from a pilot run.
      *
      * @param pilotStandardDeviation S0, from the pilot replications

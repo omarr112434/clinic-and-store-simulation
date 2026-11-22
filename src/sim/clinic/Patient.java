@@ -5,9 +5,9 @@ package sim.clinic;
  * whether they are impatient), the random numbers that decided it, and
  * what happened (when they saw the nurse and a doctor, or when they left).
  *
- * <p>The simulation fills in the fields (they are visible inside this
+ * The simulation fills in the fields (they are visible inside this
  * package only); the rest of the program reads them through the getters.
- * Times are in minutes from the opening of the clinic.</p>
+ * Times are in minutes from the opening of the clinic.
  */
 public final class Patient {
 
@@ -84,7 +84,7 @@ public final class Patient {
     }
 
     /**
-     * Tells whether the patient is elderly (over 60).
+     * Checks if the patient is elderly (over 60).
      *
      * @return true for an elderly patient, false for a middle-age patient
      */
@@ -130,7 +130,7 @@ public final class Patient {
     }
 
     /**
-     * Tells whether the patient leaves once their wait for a doctor passes the limit.
+     * Checks if the patient leaves once their wait for a doctor passes the limit.
      *
      * @return true for an impatient middle-age patient
      */
@@ -194,7 +194,7 @@ public final class Patient {
     }
 
     /**
-     * Tells whether the patient left without seeing a doctor.
+     * Checks if the patient left without seeing a doctor.
      *
      * @return true if the patient left
      */

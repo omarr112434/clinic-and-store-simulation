@@ -4,11 +4,11 @@ package sim.core;
  * Chi-square goodness-of-fit test (week 6): do the values a simulation
  * sampled follow the distribution they were supposed to come from?
  *
- * <p>It counts how often each row of a distribution was sampled (O), works
+ * It counts how often each row of a distribution was sampled (O), works
  * out how often each row was expected (E = n x probability), and computes
  * chi-square = sum of (O - E)^2 / E. The fit is accepted at the 5% level
  * if that statistic is no more than the critical value for k - 1 degrees
- * of freedom, where k is the number of rows with a probability above 0.</p>
+ * of freedom, where k is the number of rows with a probability above 0.
  */
 public final class ChiSquareTest {
 
@@ -133,7 +133,7 @@ public final class ChiSquareTest {
     }
 
     /**
-     * Tells whether the samples fit the distribution at the 5% level.
+     * Checks if the samples fit the distribution at the 5% level.
      *
      * @return true if there are samples and chi-square is no more than the critical value
      */

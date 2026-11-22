@@ -11,9 +11,9 @@ import java.util.Map;
  * mean difference is the paired-t interval D-bar +/- t(0.025, R-1) S_D / sqrt(R).
  * If it does not contain 0, the two scenarios really differ.
  *
- * <p>Pairing removes the day-to-day noise both scenarios share (a busy day
+ * Pairing removes the day-to-day noise both scenarios share (a busy day
  * is busy in both), so the interval of the difference is much narrower than
- * the two intervals of the means would suggest.</p>
+ * the two intervals of the means would suggest.
  */
 public final class PairedComparison {
 
@@ -31,7 +31,7 @@ public final class PairedComparison {
     }
 
     /**
-     * Works out the differences A - B of one measure, replication by
+     * Calculates the differences A - B of one measure, replication by
      * replication. A pair where either value is missing (NaN, for example
      * the elderly wait on a day without elderly patients) is skipped.
      *
@@ -61,7 +61,7 @@ public final class PairedComparison {
     }
 
     /**
-     * Works out the differences A - B of two series of values, position by position.
+     * Calculates the differences A - B of two series of values, position by position.
      *
      * @param a the first scenario's values, one per replication
      * @param b the second scenario's values, run with the same seed

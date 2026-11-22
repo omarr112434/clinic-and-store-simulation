@@ -33,11 +33,11 @@ public final class StoreParameters {
     private long seed;
 
     /**
-     * Creates the parameters exactly as the spec gives them (Tables 1 to 3,
+     * Creates the parameters as the spec gives them (Tables 1 to 3,
      * 1 and 4 ft3 per unit, 20 and 80 LE profit, 300 ft3 of space, a start of
-     * 100 A and 20 B, the policy N = 4, mA = 160, mB = 40), plus the choices
-     * made in ASSUMPTIONS.md (order-up-to levels, textbook delivery timing,
-     * 360 days, no warm-up, no extra costs, 100 replications, seed 12345).
+     * 100 A and 20 B, the policy N = 4, mA = 160, mB = 40), using
+     * order-up-to levels, textbook delivery timing,
+     * 360 days, no warm-up, no extra costs, 100 replications, and seed 12345.
      *
      * @return a new set of spec parameters
      */
@@ -170,7 +170,7 @@ public final class StoreParameters {
     }
 
     /**
-     * Works out how much storage space some stock takes.
+     * Calculates how much storage space some stock takes.
      *
      * @param unitsA units of product A
      * @param unitsB units of product B
@@ -181,7 +181,7 @@ public final class StoreParameters {
     }
 
     /**
-     * Tells whether a day is a review day (day N, 2N, 3N, ...), when an order is placed at close.
+     * Checks if a day is a review day (day N, 2N, 3N, ...), when an order is placed at close.
      *
      * @param day the day number, starting at 1
      * @return true on review days
@@ -191,7 +191,7 @@ public final class StoreParameters {
     }
 
     /**
-     * Works out the most the store can earn in a day on average: every unit
+     * Calculates the most the store can earn in a day on average: every unit
      * demanded is sold, E[demand A] x profit A + E[demand B] x profit B.
      * Simulated profit can never average more than this.
      *

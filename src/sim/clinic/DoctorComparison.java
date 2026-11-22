@@ -12,11 +12,11 @@ import sim.core.SummaryStatistics;
  * both cases are run: Doctor 3 sees middle-age
  * patients only, like Doctor 1, or elderly patients first, like Doctor 2.
  *
- * <p>All three clinics are run with the same seed. Every patient draws all of
+ * All three clinics are run with the same seed. Every patient draws all of
  * their random numbers when they arrive (gap, type, exam time, patience), so
  * the three clinics see exactly the same patients and only the doctors
  * differ (common random numbers). Changes are measured replication by
- * replication with a paired-t interval ({@link PairedComparison}).</p>
+ * replication with a paired-t interval (PairedComparison).
  */
 public final class DoctorComparison {
 
@@ -142,7 +142,7 @@ public final class DoctorComparison {
     }
 
     /**
-     * Works out how much a clinic lowers a measure compared with 2 doctors,
+     * Calculates how much a clinic lowers a measure compared with 2 doctors,
      * day by day: (2 doctors) - (this clinic). A positive value is a reduction.
      *
      * @param scenario the clinic's index

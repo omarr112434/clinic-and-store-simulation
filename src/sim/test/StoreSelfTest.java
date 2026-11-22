@@ -24,10 +24,10 @@ import sim.store.StoreSimulation;
  * it with test.bat; it prints PASS or FAIL for every check and exits with
  * code 1 if anything fails.
  *
- * <p>The checks follow the verification checklist: the replay test against
+ * The checks follow the verification checklist: the replay test against
  * the hand calendar table, conservation of units, limits (space, no
  * negative stock), theory against simulation, extreme cases, and common
- * random numbers.</p>
+ * random numbers.
  */
 public final class StoreSelfTest {
 
@@ -483,7 +483,7 @@ public final class StoreSelfTest {
      * Describes a chi-square result in a few words.
      *
      * @param test the test to describe
-     * @return text such as "2.81 &lt; 9.49"
+     * @return text such as "2.81 < 9.49"
      */
     private static String describe(ChiSquareTest test) {
         return String.format(java.util.Locale.US, "%.2f %s %.2f", test.getStatistic(),

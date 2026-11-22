@@ -14,19 +14,19 @@ import sim.core.ReplicationRunner;
  * The Electric Appliance Store model: a periodic-review inventory system
  * for two products that share one storage space.
  *
- * <p>Time moves one day at a time. Every day has three steps:</p>
- * <ol>
- *   <li><b>Morning:</b> orders due today are received into stock.</li>
- *   <li><b>Business hours:</b> the day's demand for A and for B is sampled
- *       and sold from stock. Demand the stock can't cover is a lost sale.</li>
- *   <li><b>Close of business:</b> ending stock and profit are recorded. On
+ * Time moves one day at a time. Every day has three steps:
+ * 
+ *   Morning: orders due today are received into stock.
+ *   Business hours: the day's demand for A and for B is sampled
+ *       and sold from stock. Demand the stock can't cover is a lost sale.
+ *   Close of business: ending stock and profit are recorded. On
  *       a review day (every N days) an order is placed: its size comes from
- *       the ordering rule, and it is cut if it wouldn't fit in the store.</li>
- * </ol>
+ *       the ordering rule, and it is cut if it wouldn't fit in the store.
+ * 
  *
- * <p>One object can run many replications; each call to
- * {@link #simulate(RandomSource[], boolean)} starts again from the
- * starting stock.</p>
+ * One object can run many replications; each call to
+ * simulate starts again from the
+ * starting stock.
  */
 public final class StoreSimulation implements ReplicationRunner.Model {
 
@@ -207,7 +207,7 @@ public final class StoreSimulation implements ReplicationRunner.Model {
     }
 
     /**
-     * Step 3, close of business: works out the day's profit and, on a review
+     * Step 3, close of business: Calculates the day's profit and, on a review
      * day, places an order.
      *
      * @param record         the day's record; profit and order details are filled in
@@ -234,11 +234,11 @@ public final class StoreSimulation implements ReplicationRunner.Model {
     /**
      * Decides what to order on a review day.
      *
-     * <p>The inventory position of a product is its stock on hand plus what
+     * The inventory position of a product is its stock on hand plus what
      * is already on order. Under the order-up-to rule the store wants
      * m - position (never less than 0); under the fixed-quantity rule it
      * wants m. The wanted order is then cut to fit the storage space, and a
-     * lead time is sampled for it.</p>
+     * lead time is sampled for it.
      *
      * @param day            the review day
      * @param orderNumber    the number this order gets

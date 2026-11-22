@@ -1,16 +1,16 @@
 package sim.core;
 
 /**
- * Works out how many replications an experiment needs (experimental design,
+ * Calculates how many replications an experiment needs (experimental design,
  * weeks 9-10). A short pilot run of R0 replications estimates the standard
  * deviation S0 of the key measure; the number needed for a 95% confidence
  * interval of +/- epsilon is then the smallest R with
- * R &gt;= (t(0.025, R-1) S0 / epsilon)^2.
+ * R >= (t(0.025, R-1) S0 / epsilon)^2.
  *
- * <p>A pilot of 10 gives only a rough S0, so {@link #check} is the second
+ * A pilot of 10 gives only a rough S0, so check is the second
  * stage: it runs the R actually chosen and reports the half-width reached.
  * If that is still wider than epsilon, the formula is applied again with the
- * standard deviation of all R replications, the better estimate.</p>
+ * standard deviation of all R replications, the better estimate.
  */
 public final class PilotStudy {
 

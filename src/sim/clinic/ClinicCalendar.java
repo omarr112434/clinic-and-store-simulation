@@ -58,7 +58,7 @@ public final class ClinicCalendar {
      * @param patients   the day's patients, in order of arrival
      * @param parameters the inputs the run used (for the random-digit ranges)
      * @param maxRows    how many patients to show at most
-     * @return one row of text per patient, in the order of {@link #columns(int)}
+     * @return one row of text per patient, in the order of columns
      */
     public static String[][] rows(List<Patient> patients, ClinicParameters parameters, int maxRows) {
         int count = Math.min(maxRows, patients.size());

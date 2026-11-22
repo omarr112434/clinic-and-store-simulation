@@ -6,10 +6,10 @@ import java.util.List;
 /**
  * Replays a fixed list of random numbers, then hands over to another source.
  *
- * <p>This is the "replay mode" used for verification: type in the random
+ * This is the "replay mode" used for verification: type in the random
  * digits of a hand-made calendar table and the program uses exactly those
  * numbers, so every row it prints can be checked against the hand table.
- * Once the list runs out, numbers come from the fallback source.</p>
+ * Once the list runs out, numbers come from the fallback source.
  */
 public final class ReplayRandomSource implements RandomSource {
 
@@ -20,7 +20,7 @@ public final class ReplayRandomSource implements RandomSource {
     /**
      * Creates a source that replays the given numbers first.
      *
-     * @param numbers  the random numbers to replay, each with 0 &lt; u &lt;= 1
+     * @param numbers  the random numbers to replay, each with 0 < u <= 1
      * @param fallback where numbers come from once the list runs out
      * @throws IllegalArgumentException if a number is outside (0, 1] or the fallback is missing
      */
@@ -60,7 +60,7 @@ public final class ReplayRandomSource implements RandomSource {
     }
 
     /**
-     * Tells whether every replayed number has been used.
+     * Checks if every replayed number has been used.
      *
      * @return true once later numbers come from the fallback source
      */
@@ -71,10 +71,10 @@ public final class ReplayRandomSource implements RandomSource {
     /**
      * Reads random numbers typed the way they appear in a hand table.
      *
-     * <p>Whole numbers are two-digit random digits, as in the textbook:
+     * Whole numbers are two-digit random digits, as in the textbook:
      * "37" means 0.37, "5" or "05" means 0.05, and "00" (or "100") means 1.00.
      * Numbers with a decimal point are used as they are ("0.375"). Numbers
-     * can be separated by spaces, commas, semicolons or new lines.</p>
+     * can be separated by spaces, commas, semicolons or new lines.
      *
      * @param text the typed numbers
      * @return the numbers as uniform values in (0, 1], in the order typed

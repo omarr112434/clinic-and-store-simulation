@@ -47,7 +47,7 @@ public final class StoreCalendar {
      * @param days       the run's daily records
      * @param parameters the inputs the run used (for the random-digit ranges)
      * @param maxDays    how many days to show at most
-     * @return one row of text per day, in the order of {@link #columns()}
+     * @return one row of text per day, in the order of columns
      */
     public static String[][] rows(List<DayRecord> days, StoreParameters parameters, int maxDays) {
         int count = Math.min(maxDays, days.size());

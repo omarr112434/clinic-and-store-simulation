@@ -10,9 +10,9 @@ import java.util.Map;
  * Runs one simulation model R times with independent random numbers and
  * summarises every output measure across the replications.
  *
- * <p>Replication r always gets the same random streams for the same seed,
+ * Replication r always gets the same random streams for the same seed,
  * so two scenarios run with one seed are compared on identical random
- * inputs (common random numbers).</p>
+ * inputs (common random numbers).
  */
 public final class ReplicationRunner {
 

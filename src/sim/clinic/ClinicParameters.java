@@ -40,19 +40,16 @@ public final class ClinicParameters {
 
     /**
      * Creates an empty set of parameters; the GUI fills in every value from
-     * its input boxes. Use {@link #specDefaults()} for the spec's values.
+     * its input boxes. Use specDefaults for the spec's values.
      */
     public ClinicParameters() {
     }
 
     /**
-     * Creates the parameters exactly as the spec gives them (Tables 1 to 3,
+     * Creates the parameters as the spec gives them (Tables 1 to 3,
      * a 0.7/0.3 patient mix, nurse times of 2 and 4 minutes, a 0.2 chance of
-     * leaving after 20 minutes, two doctors), plus the run settings chosen in
-     * ASSUMPTIONS.md: an 8-hour day, 100 replications and seed 64346. That
-     * seed was picked because the first 20 patients of its first day show
-     * every rule of the clinic, including the rare case of a patient
-     * leaving, so the calendar table demonstrates all of them.
+     * leaving after 20 minutes, two doctors), with an 8-hour day (480 min),
+     * 100 replications and seed 64346.
      *
      * @return a new set of spec parameters
      */
@@ -184,7 +181,7 @@ public final class ClinicParameters {
     }
 
     /**
-     * Works out how many patients a day to expect, with the renewal equation
+     * Calculates how many patients a day to expect, with the renewal equation
      * of the arrival process. Let m(t) be the expected number of arrivals
      * after patient 1 up to minute t; the first gap g either passes t
      * (no arrival) or brings one patient, after which the process starts
@@ -194,9 +191,9 @@ public final class ClinicParameters {
      * solved for m(t). The equation is worked out minute by minute, so it
      * needs gaps and an opening time in whole minutes.
      *
-     * <p>This is the theory for "patients per day": the simple estimate
+     * This is the theory for "patients per day": the simple estimate
      * opening / average gap is a little off, because the day starts with a
-     * patient and ends part-way through a gap.</p>
+     * patient and ends part-way through a gap.
      *
      * @return the expected number of patients per day, or NaN if the gaps
      *         or the opening time are not whole minutes

@@ -19,8 +19,8 @@ import sim.store.StoreParameters;
  * verification). Run it with test.bat; it prints PASS or FAIL for every
  * check and exits with code 1 if anything fails.
  *
- * <p>The random-number reference values verify that the combined LCG
- * implementation follows L'Ecuyer's formula exactly.</p>
+ * The random-number reference values verify that the combined LCG
+ * implementation follows L'Ecuyer's formula exactly.
  */
 public final class CoreSelfTest {
 

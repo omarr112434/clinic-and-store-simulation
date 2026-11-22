@@ -4,11 +4,11 @@ package sim.clinic;
  * One entry of the clinic's event list: something that will happen to a
  * patient at a known time.
  *
- * <p>Events are ordered by time. At the same minute, every arrival and
+ * Events are ordered by time. At the same minute, every arrival and
  * every end of service comes before a patient leaves the queue, so a
  * patient whose 20 minutes run out just as a doctor becomes free is
  * examined (their wait is not "more than 20 minutes"). Events of the same
- * kind and minute keep the order in which they were scheduled.</p>
+ * kind and minute keep the order in which they were scheduled.
  */
 final class ClinicEvent implements Comparable<ClinicEvent> {
 
@@ -48,7 +48,7 @@ final class ClinicEvent implements Comparable<ClinicEvent> {
     }
 
     /**
-     * Tells whether this is a leaving event (handled after everything else at the same minute).
+     * Checks if this is a leaving event (handled after everything else at the same minute).
      *
      * @return true for a LEAVE event
      */

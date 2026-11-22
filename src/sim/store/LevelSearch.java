@@ -14,21 +14,21 @@ import sim.core.SummaryStatistics;
  * Question 6: are there better order-up-to levels mA and mB? A grid search
  * in two steps:
  *
- * <ol>
- * <li><b>Screening.</b> Every (mA, mB) on the grid is run with the same seed
+ * 
+ * Screening. Every (mA, mB) on the grid is run with the same seed
  *     (common random numbers), and the one with the highest average daily
- *     profit is picked.</li>
- * <li><b>Confirmation.</b> Picking the best of many noisy estimates favours a
+ *     profit is picked.
+ * Confirmation. Picking the best of many noisy estimates favours a
  *     level that was lucky in the screening. So the winner and the given
  *     levels are run again on fresh random numbers (the next R replications
  *     of the same seed, which the screening never used), and the difference
- *     is judged with a paired-t interval on those new runs only.</li>
- * </ol>
+ *     is judged with a paired-t interval on those new runs only.
+ * 
  *
- * <p>The grid normally keeps only levels that fit in the store
+ * The grid normally keeps only levels that fit in the store
  * (mA x space of A + mB x space of B within the capacity): higher levels
  * can never be stocked in full. The given levels are always run as well,
- * even when they don't fit (the spec's 160 and 40 need 320 ft3).</p>
+ * even when they don't fit (the spec's 160 and 40 need 320 ft3).
  */
 public final class LevelSearch {
 
@@ -76,7 +76,7 @@ public final class LevelSearch {
         }
 
         /**
-         * Tells whether both levels fit in the store together.
+         * Checks if both levels fit in the store together.
          *
          * @return true if mA and mB need no more than the storage capacity
          */

@@ -18,24 +18,24 @@ import sim.core.ReplicationRunner;
  * (or more) doctors, simulated with an event list and the three-phase
  * method.
  *
- * <p>The clock jumps from one event time to the next. At each event time:</p>
- * <ol>
- *   <li><b>Phase A:</b> the clock moves to the time of the next event.</li>
- *   <li><b>Phase B:</b> every arrival and every end of service due at that
+ * The clock jumps from one event time to the next. At each event time:
+ * 
+ *   Phase A: the clock moves to the time of the next event.
+ *   Phase B: every arrival and every end of service due at that
  *       time is carried out. These only change the state (who is waiting,
- *       who is free); nobody starts a service yet.</li>
- *   <li><b>Phase C:</b> every free server takes the next patient its rules
+ *       who is free); nobody starts a service yet.
+ *   Phase C: every free server takes the next patient its rules
  *       allow: the nurse takes elderly patients first, Doctor 2 takes elderly
  *       patients first, Doctor 1 takes middle-age patients, and Doctor 2
- *       helps with middle-age patients when no elderly patient is waiting.</li>
- *   <li>Last, impatient patients whose wait for a doctor has reached the
- *       limit (20 minutes) leave.</li>
- * </ol>
+ *       helps with middle-age patients when no elderly patient is waiting.
+ *   Last, impatient patients whose wait for a doctor has reached the
+ *       limit (20 minutes) leave.
+ * 
  *
- * <p>Doors open at minute 0 and the first patient arrives then. Patients who
+ * Doors open at minute 0 and the first patient arrives then. Patients who
  * arrive by the closing time are all seen (or leave); the day ends when the
  * last patient goes. One object can run many replications; each call to
- * {@link #simulate(RandomSource[], boolean)} starts a new, empty day.</p>
+ * simulate starts a new, empty day.
  */
 public final class ClinicSimulation implements ReplicationRunner.Model {
 
@@ -347,12 +347,12 @@ public final class ClinicSimulation implements ReplicationRunner.Model {
      * Draws the time until the next patient and schedules their arrival if
      * it is no later than the closing time.
      *
-     * <p>The day's average time between arrivals uses only the gaps between
+     * The day's average time between arrivals uses only the gaps between
      * patients who were let in: (arrivals - 1) gaps, as in the lab formula.
      * The goodness-of-fit counts take every gap drawn, including the last
      * one that would bring a patient after closing. Pooled over many days,
      * leaving that last gap out would over-count short gaps, because busy
-     * days contribute more of them.</p>
+     * days contribute more of them.
      *
      * @param previous the patient who just arrived
      */
@@ -536,7 +536,7 @@ public final class ClinicSimulation implements ReplicationRunner.Model {
     }
 
     /**
-     * Works out the run's output measures from the patients' visits and the
+     * Calculates the run's output measures from the patients' visits and the
      * servers' busy times. Averages over no patients (for example elderly
      * waits on a day without elderly patients) are NaN, which the
      * statistics skip.
@@ -651,7 +651,7 @@ public final class ClinicSimulation implements ReplicationRunner.Model {
     }
 
     /**
-     * Works out a percentage.
+     * Calculates a percentage.
      *
      * @param part  how many have the property
      * @param whole how many there are

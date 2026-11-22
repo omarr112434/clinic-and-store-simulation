@@ -27,10 +27,10 @@ import sim.core.SummaryStatistics;
  * it with test.bat; it prints PASS or FAIL for every check and exits with
  * code 1 if anything fails.
  *
- * <p>The checks follow the verification checklist: the replay test against
+ * The checks follow the verification checklist: the replay test against
  * the hand calendar table, every queue rule checked patient by patient on
  * many different runs, Little's law, theory against simulation, extreme
- * cases, and common random numbers.</p>
+ * cases, and common random numbers.
  */
 public final class ClinicSelfTest {
 
@@ -1070,7 +1070,7 @@ public final class ClinicSelfTest {
      * Describes a chi-square result in a few words.
      *
      * @param test the test to describe
-     * @return text such as "2.40 &lt; 7.81"
+     * @return text such as "2.40 < 7.81"
      */
     private static String describe(ChiSquareTest test) {
         return String.format(java.util.Locale.US, "%.2f %s %.2f", test.getStatistic(),

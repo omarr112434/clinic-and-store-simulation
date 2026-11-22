@@ -6,9 +6,9 @@ import java.util.Locale;
  * A discrete probability distribution given as a table of values and
  * probabilities, exactly like the tables in the project spec.
  *
- * <p>It builds the cumulative table, gives each value its range of random
+ * It builds the cumulative table, gives each value its range of random
  * digits (for hand simulation), samples values by the inverse-transform
- * method, and computes the theoretical mean E[X] = sum of x * p(x).</p>
+ * method, and computes the theoretical mean E[X] = sum of x * p(x).
  */
 public final class DiscreteDistribution {
 
@@ -105,7 +105,7 @@ public final class DiscreteDistribution {
      * method: returns the first value whose cumulative probability is at
      * least u.
      *
-     * @param u a uniform random number, 0 &lt; u &lt;= 1
+     * @param u a uniform random number, 0 < u <= 1
      * @return the sampled value
      */
     public double sample(double u) {
@@ -126,7 +126,7 @@ public final class DiscreteDistribution {
      * Finds the table row that a uniform random number falls into
      * (the first row whose cumulative probability is at least u).
      *
-     * @param u a uniform random number, 0 &lt; u &lt;= 1
+     * @param u a uniform random number, 0 < u <= 1
      * @return the row index, from 0 to size() - 1
      */
     public int rowFor(double u) {
@@ -166,7 +166,7 @@ public final class DiscreteDistribution {
     }
 
     /**
-     * Works out how many random digits a hand table needs so that every
+     * Calculates how many random digits a hand table needs so that every
      * cumulative probability is a whole number of digit steps: 2 digits
      * (01 to 00) when every probability has at most two decimals, else 3 or 4.
      *
@@ -214,7 +214,7 @@ public final class DiscreteDistribution {
      * 0.37 as "37" and 1.00 as "00". The digits always fall inside the
      * range of the row that the number samples.
      *
-     * @param u a uniform random number, 0 &lt; u &lt;= 1
+     * @param u a uniform random number, 0 < u <= 1
      * @return the random digits as text
      */
     public String digitsFor(double u) {
@@ -306,7 +306,7 @@ public final class DiscreteDistribution {
     }
 
     /**
-     * Tells whether every value is a whole number (needed for days and units).
+     * Checks if every value is a whole number (needed for days and units).
      *
      * @return true if no value has a fractional part
      */
